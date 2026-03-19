@@ -61,7 +61,7 @@ FundPulse 是一个基于 `Cloudflare Pages + Functions + D1` 的小型基金工
 不要直接双击 `index.html` 打开，推荐使用 Cloudflare 本地开发方式：
 
 ```bash
-wrangler pages dev .
+wrangler pages dev . --config wrangler.local.toml
 ```
 
 如果本机还没安装 Wrangler：
@@ -84,7 +84,16 @@ wrangler login
 wrangler d1 create your-d1-database-name
 ```
 
-把返回的 `database_id` 填进 [wrangler.toml](/Users/liuqy/Documents/基金web/wrangler.toml)。
+公开仓库里的 [wrangler.toml](/Users/liuqy/Documents/基金web/wrangler.toml) 建议只保留模板配置。  
+你自己的真实配置建议写到本地的 `wrangler.local.toml`，不要提交到 GitHub。
+
+可以直接复制一份：
+
+```bash
+cp wrangler.toml wrangler.local.toml
+```
+
+然后把返回的真实 `database_id` 填进 `wrangler.local.toml`。
 
 ### 3. 初始化表结构
 
@@ -95,7 +104,7 @@ wrangler d1 execute your-d1-database-name --file=./schema.sql
 ### 4. 本地预览
 
 ```bash
-wrangler pages dev .
+wrangler pages dev . --config wrangler.local.toml
 ```
 
 ## 部署
@@ -103,7 +112,7 @@ wrangler pages dev .
 部署到 Cloudflare Pages：
 
 ```bash
-wrangler pages deploy . --project-name your-pages-project-name --commit-dirty=true
+wrangler pages deploy . --config wrangler.local.toml --project-name your-pages-project-name --commit-dirty=true
 ```
 
 如果使用 Pages 控制台接 Git 仓库：

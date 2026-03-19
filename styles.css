@@ -366,6 +366,15 @@ input {
   align-items: start;
 }
 
+.layout > *,
+.left-stack,
+.panel,
+.panel-watchlist,
+.fund-news,
+.watchlist-grid {
+  min-width: 0;
+}
+
 .left-stack,
 .position-form {
   display: grid;
@@ -467,6 +476,10 @@ input {
   margin-bottom: 14px;
 }
 
+.panel-head > * {
+  min-width: 0;
+}
+
 .panel h2 {
   font-size: 22px;
   line-height: 1.12;
@@ -477,6 +490,16 @@ input {
   max-width: 280px;
   font-size: 13px;
   line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.left-stack .panel-head {
+  display: grid;
+  gap: 6px;
+}
+
+.left-stack .panel-desc {
+  max-width: none;
 }
 
 .focus-header {
@@ -641,6 +664,7 @@ input {
   color: var(--title);
   font-size: 18px;
   font-family: "Outfit", sans-serif;
+  overflow-wrap: anywhere;
 }
 
 .news-headline-desc {
@@ -659,6 +683,8 @@ input {
   color: var(--brand);
   font-size: 12px;
   font-weight: 700;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .news-tag.subtle {
@@ -680,6 +706,12 @@ input {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
+}
+
+.news-headline-top > *,
+.news-title-row > *,
+.news-meta > * {
+  min-width: 0;
 }
 
 .news-search-bar input {
@@ -793,6 +825,7 @@ input {
   font-size: 17px;
   line-height: 1.45;
   flex: 1;
+  overflow-wrap: anywhere;
 }
 
 .news-item p {

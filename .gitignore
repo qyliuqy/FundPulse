@@ -1,4 +1,5 @@
 .wrangler/
+wrangler.local.toml
 .DS_Store
 .env
 .env.*
