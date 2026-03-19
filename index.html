@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>基金实时估值</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20260319-1110" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <div class="hero-top">
+            <div class="hero-copy-main">
+              <p class="eyebrow">Fund Estimate</p>
+              <h1>我的基金估值</h1>
+              <p class="hero-text">
+                搜索基金、录入持仓、自动同步到云端。打开页面就能快速看估值、今日收益和累计盈亏。
+              </p>
+            </div>
+            <div id="gold-widget" class="gold-widget"></div>
+          </div>
+          <div class="hero-meta">
+            <span id="market-status" class="pill">交易中</span>
+            <span id="refresh-time" class="pill subtle">估值更新时间 --</span>
+          </div>
+          <div id="data-status-banner" class="data-status-banner"></div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-title">组合概览</div>
+          <div id="board-summary" class="hero-stats"></div>
+        </div>
+      </header>
+
+      <main class="layout">
+        <div class="left-stack">
+          <section class="panel panel-account">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">账户</p>
+                <h2>登录与同步</h2>
+              </div>
+              <p class="panel-desc">给自己用的极简账号区。登录后会自动同步自选和持仓。</p>
+            </div>
+            <div id="auth-panel" class="auth-panel">
+              <div id="auth-guest" class="auth-guest">
+                <label>
+                  <span>邮箱</span>
+                  <input id="auth-email" type="email" placeholder="you@example.com" />
+                </label>
+                <label>
+                  <span>密码</span>
+                  <input id="auth-password" type="password" placeholder="至少 6 位" />
+                </label>
+                <div class="auth-actions">
+                  <button id="login-btn" type="button" class="secondary-btn">登录</button>
+                  <button id="register-btn" type="button" class="ghost-btn">注册</button>
+                </div>
+                <p class="auth-help">首次使用先注册。密码至少 6 位，登录后持仓会自动同步。</p>
+              </div>
+              <div id="auth-user" class="auth-user">
+                <div class="auth-user-card">
+                  <span>当前账号</span>
+                  <strong id="current-user-email">--</strong>
+                </div>
+                <div class="auth-actions">
+                  <button id="sync-btn" type="button" class="secondary-btn">立即同步</button>
+                  <button id="logout-btn" type="button" class="ghost-btn">退出</button>
+                </div>
+              </div>
+              <div id="auth-status" class="auth-status"></div>
+            </div>
+          </section>
+
+          <section class="panel panel-focus">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">当前基金</p>
+                <h2>估值详情</h2>
+              </div>
+              <p class="panel-desc">点击右侧任意基金卡片，这里会同步显示更完整的状态信息。</p>
+            </div>
+            <div id="focus-fund-detail" class="focus-detail"></div>
+          </section>
+
+          <section class="panel panel-news">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">基金资讯</p>
+                <h2>相关新闻</h2>
+              </div>
+              <p class="panel-desc">先给当前选中的基金配一个新闻专栏，后面可以接真实新闻源。</p>
+            </div>
+            <div id="fund-news" class="fund-news"></div>
+          </section>
+
+          <section class="panel panel-search">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">基金搜索</p>
+                <h2>添加自选基金</h2>
+              </div>
+              <p class="panel-desc">按代码或名称搜索，加入后会立刻进入你的估值列表。</p>
+            </div>
+            <label class="search-box">
+              <span>搜索基金</span>
+              <input id="fund-search-input" type="text" placeholder="例如 001875 / 前海开源" />
+            </label>
+            <div id="search-results" class="search-results"></div>
+          </section>
+
+          <section class="panel panel-position">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">持仓录入</p>
+                <h2>填写持仓成本</h2>
+              </div>
+              <p class="panel-desc">只填份额和成本净值，收益会自动跟着估值更新。</p>
+            </div>
+            <form id="position-form" class="position-form">
+              <label>
+                <span>基金</span>
+                <select id="position-fund-select"></select>
+              </label>
+              <label>
+                <span>持有份额</span>
+                <input id="position-shares" type="number" min="0" step="0.01" placeholder="1000" required />
+              </label>
+              <label>
+                <span>成本净值</span>
+                <input id="position-cost-nav" type="number" min="0" step="0.0001" placeholder="1.2456" required />
+              </label>
+              <button type="submit" class="secondary-btn">保存持仓</button>
+            </form>
+          </section>
+        </div>
+
+        <section class="panel panel-watchlist">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">实时估值</p>
+              <h2>我的自选基金</h2>
+            </div>
+            <p class="panel-desc">集中看估算净值、今日收益和累计盈亏，适合自己长期盯盘。</p>
+          </div>
+          <div class="watch-toolbar">
+            <label class="toolbar-field">
+              <span>排序方式</span>
+              <select id="sort-select">
+                <option value="default">默认顺序</option>
+                <option value="todayProfit">按今日收益</option>
+                <option value="totalProfit">按累计盈亏</option>
+                <option value="estimatedChangeRate">按估算涨跌幅</option>
+                <option value="marketValue">按当前市值</option>
+              </select>
+            </label>
+            <label class="toolbar-check">
+              <input id="holding-only-toggle" type="checkbox" />
+              <span>仅看已录持仓</span>
+            </label>
+          </div>
+          <div id="watchlist-empty" class="empty-state">
+            还没有添加基金，先在左侧搜索一只基金。
+          </div>
+          <div id="watchlist-grid" class="watchlist-grid"></div>
+        </section>
+      </main>
+
+      <section class="footnote">
+        估值结果仅供参考，基于本地模拟行情计算，收益按你录入的持仓份额和成本净值估算。
+      </section>
+    </div>
+
+    <aside id="detail-drawer" class="drawer">
+      <div id="drawer-backdrop" class="drawer-backdrop"></div>
+      <div class="drawer-panel">
+        <div class="drawer-head">
+          <div>
+            <p class="panel-kicker">基金详情</p>
+            <h2>实时估值明细</h2>
+          </div>
+          <button id="drawer-close" class="ghost-btn" type="button">关闭</button>
+        </div>
+        <div id="drawer-content" class="drawer-content"></div>
+      </div>
+    </aside>
+
+    <template id="search-result-template">
+      <article class="search-item">
+        <div class="search-main">
+          <h3></h3>
+          <p class="code-line"></p>
+        </div>
+        <div class="search-metrics"></div>
+        <button class="secondary-btn">加入自选</button>
+      </article>
+    </template>
+
+    <template id="fund-card-template">
+      <article class="fund-card">
+        <div class="fund-card-top">
+          <div class="fund-main">
+            <p class="fund-type"></p>
+            <h3></h3>
+            <p class="code-line"></p>
+          </div>
+          <div class="fund-actions">
+            <button class="ghost-btn detail-btn" type="button">详情</button>
+            <button class="ghost-btn remove-btn" type="button">移除</button>
+          </div>
+        </div>
+        <div class="fund-metrics"></div>
+      </article>
+    </template>
+
+    <script type="module" src="./src/main.js?v=20260319-1110"></script>
+  </body>
+</html>
