@@ -1,8 +1,8 @@
-name = "fund-estimator"
+name = "your-pages-project-name"
 compatibility_date = "2026-03-18"
 pages_build_output_dir = "."
 
 [[d1_databases]]
 binding = "DB"
-database_name = "fund-estimator-db"
-database_id = "09f9e4b2-51ff-46cb-9d89-5efe84d8bc23"
+database_name = "your-d1-database-name"
+database_id = "replace-with-your-d1-database-id"

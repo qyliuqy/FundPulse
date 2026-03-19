@@ -81,7 +81,7 @@ wrangler login
 ### 2. 创建 D1 数据库
 
 ```bash
-wrangler d1 create fund-estimator-db
+wrangler d1 create your-d1-database-name
 ```
 
 把返回的 `database_id` 填进 [wrangler.toml](/Users/liuqy/Documents/基金web/wrangler.toml)。
@@ -89,7 +89,7 @@ wrangler d1 create fund-estimator-db
 ### 3. 初始化表结构
 
 ```bash
-wrangler d1 execute fund-estimator-db --file=./schema.sql
+wrangler d1 execute your-d1-database-name --file=./schema.sql
 ```
 
 ### 4. 本地预览
@@ -103,7 +103,7 @@ wrangler pages dev .
 部署到 Cloudflare Pages：
 
 ```bash
-wrangler pages deploy . --project-name fund-estimator --commit-dirty=true
+wrangler pages deploy . --project-name your-pages-project-name --commit-dirty=true
 ```
 
 如果使用 Pages 控制台接 Git 仓库：
@@ -116,7 +116,7 @@ wrangler pages deploy . --project-name fund-estimator --commit-dirty=true
 
 - Binding type: `D1 database`
 - Variable name: `DB`
-- Database: `fund-estimator-db`
+- Database: `your-d1-database-name`
 
 ## 主要接口
 
