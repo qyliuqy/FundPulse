@@ -33,9 +33,9 @@ input {
 }
 
 .page-shell {
-  width: min(1160px, calc(100% - 24px));
+  width: min(1320px, calc(100% - 20px));
   margin: 0 auto;
-  padding: 18px 0 24px;
+  padding: 12px 0 18px;
 }
 
 .hero,
@@ -49,16 +49,16 @@ input {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) 320px;
-  gap: 14px;
-  margin-bottom: 16px;
+  grid-template-columns: minmax(0, 1.45fr) 290px;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 .hero-copy,
 .hero-card,
 .panel {
-  border-radius: 22px;
-  padding: 20px;
+  border-radius: 18px;
+  padding: 16px;
 }
 
 .hero-copy {
@@ -68,8 +68,8 @@ input {
 
 .hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
-  gap: 18px;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 14px;
   align-items: start;
 }
 
@@ -99,7 +99,7 @@ input {
 
 .hero h1 {
   max-width: 10ch;
-  font-size: clamp(30px, 3.8vw, 52px);
+  font-size: clamp(28px, 3.2vw, 46px);
   line-height: 1.02;
   letter-spacing: -0.03em;
 }
@@ -113,14 +113,14 @@ input {
 
 .hero-text {
   max-width: 50ch;
-  margin: 12px 0 0;
-  font-size: 14px;
-  line-height: 1.65;
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
 }
 
 .gold-widget-card {
-  min-height: 188px;
-  padding: 14px 16px;
+  min-height: 170px;
+  padding: 12px 14px;
   border-radius: 18px;
   background:
     radial-gradient(circle at top right, rgba(255, 198, 82, 0.24), transparent 34%),
@@ -152,7 +152,7 @@ input {
 .gold-widget-head strong {
   color: var(--title);
   margin-top: 3px;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1;
   font-family: "Outfit", sans-serif;
 }
@@ -170,13 +170,13 @@ input {
 }
 
 .gold-widget-list {
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .gold-item {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  padding: 10px 0;
+  padding: 8px 0;
   border-top: 1px solid rgba(18, 32, 51, 0.08);
 }
 
@@ -217,13 +217,13 @@ input {
 
 .gold-item-value {
   text-align: right;
-  min-width: 96px;
+  min-width: 84px;
 }
 
 .gold-item-value strong {
   display: block;
   color: var(--title);
-  font-size: 24px;
+  font-size: 21px;
   line-height: 0.95;
   font-family: "Outfit", sans-serif;
   letter-spacing: -0.03em;
@@ -256,14 +256,14 @@ input {
 }
 
 .data-status-banner {
-  margin-top: 12px;
+  margin-top: 10px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .status-banner-item {
   min-width: 0;
-  padding: 12px 14px;
-  border-radius: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
   background: #f8fbff;
   border: 1px solid #e7eef7;
 }
@@ -278,7 +278,7 @@ input {
   display: block;
   margin-top: 4px;
   color: var(--title);
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.4;
 }
 
@@ -290,11 +290,11 @@ input {
 .search-metrics,
 .fund-metrics {
   display: grid;
-  gap: 12px;
+  gap: 10px;
 }
 
 .hero-meta {
-  margin-top: 14px;
+  margin-top: 10px;
   grid-auto-flow: column;
   justify-content: start;
 }
@@ -302,7 +302,7 @@ input {
 .pill {
   display: inline-flex;
   align-items: center;
-  padding: 8px 12px;
+  padding: 7px 10px;
   border-radius: 999px;
   background: var(--brand-soft);
   color: var(--brand);
@@ -329,7 +329,7 @@ input {
 }
 
 .hero-stats {
-  margin-top: 12px;
+  margin-top: 10px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
@@ -337,8 +337,8 @@ input {
   display: grid;
   gap: 4px;
   min-width: 0;
-  padding: 14px;
-  border-radius: 16px;
+  padding: 12px;
+  border-radius: 14px;
   background: rgba(255, 255, 255, 0.08);
 }
 
@@ -356,13 +356,13 @@ input {
 }
 
 .summary-item strong {
-  font-size: clamp(17px, 2vw, 24px);
+  font-size: clamp(16px, 1.5vw, 21px);
   overflow-wrap: anywhere;
   word-break: break-word;
 }
 
 .layout {
-  grid-template-columns: 340px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   align-items: start;
 }
 
@@ -378,7 +378,7 @@ input {
 .left-stack,
 .position-form {
   display: grid;
-  gap: 14px;
+  gap: 10px;
 }
 
 .auth-panel,
@@ -386,14 +386,14 @@ input {
 .auth-user,
 .auth-actions {
   display: grid;
-  gap: 10px;
+  gap: 8px;
 }
 
 .auth-help {
   margin: -2px 0 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 11px;
+  line-height: 1.5;
 }
 
 .auth-guest label {
@@ -406,7 +406,7 @@ input {
 
 .auth-guest input {
   width: 100%;
-  padding: 12px 14px;
+  padding: 10px 12px;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: #f8fbff;
@@ -425,8 +425,8 @@ input {
 
 .auth-user-card,
 .auth-status {
-  padding: 12px 14px;
-  border-radius: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
   background: #f8fbff;
   border: 1px solid #e7eef7;
 }
@@ -447,7 +447,7 @@ input {
 }
 
 .auth-status {
-  min-height: 52px;
+  min-height: 46px;
 }
 
 .auth-status.positive strong {
@@ -465,15 +465,15 @@ input {
 .fund-news,
 .news-list {
   display: grid;
-  gap: 10px;
+  gap: 8px;
 }
 
 .panel-head {
   display: flex;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
   align-items: flex-start;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .panel-head > * {
@@ -481,15 +481,15 @@ input {
 }
 
 .panel h2 {
-  font-size: 22px;
+  font-size: 18px;
   line-height: 1.12;
 }
 
 .panel-desc {
   margin: 0;
-  max-width: 280px;
-  font-size: 13px;
-  line-height: 1.55;
+  max-width: 260px;
+  font-size: 12px;
+  line-height: 1.45;
   overflow-wrap: anywhere;
 }
 
@@ -511,7 +511,7 @@ input {
 
 .focus-header h3 {
   margin: 0;
-  font-size: 24px;
+  font-size: 20px;
   line-height: 1.2;
   font-family: "Outfit", sans-serif;
   color: var(--title);
@@ -552,8 +552,8 @@ input {
 .focus-stat,
 .trend-card,
 .focus-note {
-  padding: 16px;
-  border-radius: 18px;
+  padding: 12px;
+  border-radius: 14px;
   background: #f8fbff;
   border: 1px solid #e8f0f8;
 }
@@ -571,16 +571,16 @@ input {
 .focus-stat strong,
 .focus-note strong {
   display: block;
-  margin-top: 6px;
+  margin-top: 4px;
   font-family: "Outfit", sans-serif;
-  font-size: 22px;
+  font-size: 18px;
   line-height: 1.1;
   color: var(--title);
 }
 
 .trend-card {
   display: grid;
-  gap: 14px;
+  gap: 10px;
 }
 
 .trend-copy strong {
@@ -593,14 +593,14 @@ input {
 .trend-note {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.6;
+  font-size: 12px;
+  line-height: 1.45;
 }
 
 .trend-bars {
   grid-template-columns: repeat(12, minmax(0, 1fr));
   align-items: end;
-  min-height: 108px;
+  min-height: 84px;
 }
 
 .trend-bar {
@@ -631,8 +631,8 @@ input {
 .news-headline,
 .news-item,
 .news-ranking {
-  padding: 16px;
-  border-radius: 18px;
+  padding: 12px;
+  border-radius: 14px;
   background: #f8fbff;
   border: 1px solid #e8f0f8;
 }
@@ -660,28 +660,28 @@ input {
 
 .news-headline strong {
   display: block;
-  margin-top: 6px;
+  margin-top: 4px;
   color: var(--title);
-  font-size: 18px;
+  font-size: 16px;
   font-family: "Outfit", sans-serif;
   overflow-wrap: anywhere;
 }
 
 .news-headline-desc {
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.6;
+  font-size: 12px;
+  line-height: 1.45;
 }
 
 .news-tag {
   display: inline-flex;
   align-items: center;
-  padding: 6px 10px;
+  padding: 5px 8px;
   border-radius: 999px;
   background: rgba(23, 104, 229, 0.1);
   color: var(--brand);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   max-width: 100%;
   overflow-wrap: anywhere;
@@ -760,9 +760,9 @@ input {
 .news-ranking-item {
   display: grid;
   grid-template-columns: 28px minmax(0, 1fr) auto;
-  gap: 12px;
+  gap: 10px;
   align-items: center;
-  padding: 12px 0;
+  padding: 10px 0;
   border-top: 1px solid #e8f0f8;
 }
 
@@ -787,8 +787,8 @@ input {
 .news-ranking-item p {
   margin: 0;
   color: var(--title);
-  font-size: 13px;
-  line-height: 1.6;
+  font-size: 12px;
+  line-height: 1.45;
 }
 
 .news-ranking-item strong {
@@ -798,7 +798,7 @@ input {
 
 .news-item {
   display: grid;
-  gap: 12px;
+  gap: 8px;
   text-decoration: none;
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
@@ -822,16 +822,16 @@ input {
 .news-item h3 {
   margin: 0;
   color: var(--title);
-  font-size: 17px;
-  line-height: 1.45;
+  font-size: 15px;
+  line-height: 1.35;
   flex: 1;
   overflow-wrap: anywhere;
 }
 
 .news-item p {
-  margin: 8px 0 0;
-  font-size: 13px;
-  line-height: 1.7;
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 .news-meta {
@@ -860,27 +860,27 @@ input {
 .watch-toolbar {
   display: flex;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
   align-items: end;
-  margin-bottom: 18px;
-  padding: 14px 16px;
-  border-radius: 18px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
   background: #f8fbff;
   border: 1px solid #e8f0f8;
 }
 
 .toolbar-field {
   display: grid;
-  gap: 8px;
-  min-width: 220px;
-  font-size: 13px;
+  gap: 6px;
+  min-width: 190px;
+  font-size: 12px;
   color: var(--muted);
   font-weight: 600;
 }
 
 .toolbar-field select {
   width: 100%;
-  padding: 12px 14px;
+  padding: 10px 12px;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: #ffffff;
@@ -890,9 +890,9 @@ input {
 .toolbar-check {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   color: var(--text);
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -905,17 +905,17 @@ input {
 
 .search-box {
   display: grid;
-  gap: 8px;
-  font-size: 13px;
+  gap: 6px;
+  font-size: 12px;
   color: var(--muted);
   font-weight: 600;
 }
 
 .search-box input {
   width: 100%;
-  padding: 15px 16px;
+  padding: 11px 12px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 12px;
   background: #f8fbff;
   color: var(--text);
 }
@@ -929,8 +929,8 @@ input {
 
 .position-form label {
   display: grid;
-  gap: 8px;
-  font-size: 13px;
+  gap: 6px;
+  font-size: 12px;
   color: var(--muted);
   font-weight: 600;
 }
@@ -939,9 +939,9 @@ input {
 .position-form select,
 .toolbar-field select {
   width: 100%;
-  padding: 15px 16px;
+  padding: 11px 12px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 12px;
   background: #f8fbff;
   color: var(--text);
 }
@@ -957,8 +957,8 @@ input {
 
 .search-item,
 .fund-card {
-  border-radius: 20px;
-  padding: 18px;
+  border-radius: 16px;
+  padding: 14px;
 }
 
 .fund-card-active {
@@ -968,18 +968,18 @@ input {
 
 .search-item {
   display: grid;
-  gap: 14px;
+  gap: 10px;
 }
 
 .search-item h3,
 .fund-card h3 {
-  font-size: 21px;
-  line-height: 1.25;
+  font-size: 18px;
+  line-height: 1.2;
 }
 
 .code-line {
-  margin: 8px 0 0;
-  font-size: 13px;
+  margin: 5px 0 0;
+  font-size: 12px;
 }
 
 .search-metrics {
@@ -988,14 +988,14 @@ input {
 
 .fund-metrics {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: 16px;
+  margin-top: 10px;
 }
 
 .metric-item {
   display: grid;
-  gap: 6px;
-  padding: 14px;
-  border-radius: 16px;
+  gap: 4px;
+  padding: 10px;
+  border-radius: 12px;
   background: var(--panel-soft);
   border: 1px solid #ecf2f8;
 }
@@ -1007,19 +1007,19 @@ input {
 
 .metric-value {
   margin-top: 4px;
-  font-size: 24px;
+  font-size: 18px;
 }
 
 .fund-card-top {
   display: flex;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   align-items: flex-start;
 }
 
 .fund-actions {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
 }
 
@@ -1027,8 +1027,8 @@ input {
 .secondary-btn,
 .ghost-btn {
   border: 0;
-  border-radius: 14px;
-  padding: 12px 16px;
+  border-radius: 12px;
+  padding: 9px 12px;
   font-weight: 700;
   cursor: pointer;
   transition: transform 0.16s ease, opacity 0.16s ease;
@@ -1060,17 +1060,17 @@ input {
 }
 
 .empty-state {
-  padding: 18px;
-  border-radius: 16px;
+  padding: 12px;
+  border-radius: 12px;
   border: 1px dashed #d7e1ec;
   background: #f8fbff;
   color: var(--muted);
 }
 
 .footnote {
-  margin-top: 18px;
+  margin-top: 12px;
   text-align: center;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .drawer {
@@ -1101,7 +1101,7 @@ input {
   right: 0;
   width: min(560px, 100%);
   height: 100%;
-  padding: 24px;
+  padding: 18px;
   background: #ffffff;
   border-left: 1px solid var(--line);
   box-shadow: -24px 0 60px rgba(7, 18, 32, 0.12);
@@ -1123,14 +1123,14 @@ input {
 }
 
 .drawer-head {
-  padding-bottom: 18px;
-  margin-bottom: 18px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
   border-bottom: 1px solid #e7eef7;
 }
 
 .drawer-content {
   display: grid;
-  gap: 18px;
+  gap: 14px;
 }
 
 .drawer-summary h3,
@@ -1151,9 +1151,9 @@ input {
 
 .history-card {
   display: grid;
-  gap: 14px;
-  padding: 16px;
-  border-radius: 18px;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 14px;
   background: #f8fbff;
   border: 1px solid #e7eef7;
 }
@@ -1176,8 +1176,8 @@ input {
 }
 
 .history-chart {
-  height: 140px;
-  border-radius: 14px;
+  height: 120px;
+  border-radius: 12px;
   background: linear-gradient(180deg, rgba(23, 104, 229, 0.06), rgba(23, 104, 229, 0.01));
   padding: 8px;
 }
@@ -1201,8 +1201,8 @@ input {
 }
 
 .api-item {
-  padding: 14px 16px;
-  border-radius: 16px;
+  padding: 10px 12px;
+  border-radius: 12px;
   background: #f8fbff;
   border: 1px solid #e7eef7;
 }
@@ -1215,9 +1215,9 @@ input {
 
 .api-item strong {
   display: block;
-  margin-top: 6px;
+  margin-top: 4px;
   color: var(--title);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.5;
   word-break: break-word;
 }
